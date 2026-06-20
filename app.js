@@ -164,6 +164,7 @@ function changeCartQuantity(productId, delta) {
 }
 
 function calculateTotal() {
+
   return cart.reduce((sum, item) => sum + parseFloat(item.price) * item.quantity, 0);
 }
 
